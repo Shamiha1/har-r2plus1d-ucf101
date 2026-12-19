@@ -22,7 +22,7 @@ Evaluated on 3,783 test videos (groups g01–g07).
 
 Best validation accuracy was 90.28% (epoch 10). The checkpoint was selected on the validation set, and the test set was not used for any training decision.
 
-![Training curves](results/training_curves.png)
+training_curves.png
 
 ## Method
 
@@ -38,7 +38,7 @@ Best validation accuracy was 90.28% (epoch 10). The checkpoint was selected on t
 
 | Path | Description |
 |---|---|
-| `notebook/` | Colab notebook containing the full pipeline |
+| `har-r2plus1d-ucf101.ipynb/` | Colab notebook containing the full pipeline |
 | `results/` | Training curves, confusion matrix, ROC curve, per-class classification report |
 | `requirements.txt` | Python dependencies (versions not pinned) |
 
