@@ -22,7 +22,7 @@ Evaluated on 3,783 test videos (groups g01–g07).
 
 Best validation accuracy was 90.28% (epoch 10). The checkpoint was selected on the validation set, and the test set was not used for any training decision.
 
-training_curves.png
+[training_curves.png](https://github.com/Shamiha1/har-r2plus1d-ucf101/blob/main/training_curves.png?raw=true)
 
 ## Method
 
